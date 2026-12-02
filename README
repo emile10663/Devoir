@@ -1,0 +1,11 @@
+# TP  séquences 1 à 3
+
+- Python :  3.14.6 ; pandas : 3.1.1 .
+- Source : Retail Data Analytics, Kaggle (manjeetsingh/retaildataset), 3 CSV, 45 magasins, 2010 à 2013.
+- Dates converties avec `format="%d/%m/%Y"` ; toutes les dates sont des vendredis.
+- Valeurs manquantes : `MarkDown` conservées en `NaN` (pas de remplacement par 0), indicateur `promo_active` créé avant tout traitement ; `CPI` et `Unemployment` non comblés (manques hors période de ventes).
+- Ventes négatives : 1 285 lignes conservées (chiffre d'affaires net), signalées par `est_retour`, aucune suppression.
+- `Temperature` supposée en °F, convertie en `temp_celsius` ; `Fuel_Price` supposé en $/gallon, non converti.
+- Jointures : toujours avec `validate` ; ventes agrégées au niveau (`Store`, `Date`) avant de joindre.
+- Table `hebdo` : 6 435 lignes, total 6 737 218 987,11, 0 doublon.
+- Exécution : Kernel > Restart and Run All.
